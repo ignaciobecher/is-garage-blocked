@@ -1,4 +1,4 @@
-# camera_ptz
+# is-garage-blocked
 
 Sistema de vigilancia con cámara IP que detecta personas y vehículos en tiempo real usando YOLOv8, y envía alertas por Telegram.
 
